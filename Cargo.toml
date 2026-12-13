@@ -15,7 +15,7 @@ tray-icon = "0.26"
 global-hotkey = "0.8"
 cpal = "0.18"
 hound = "3.5"
-rusqlite = { version = "0.40", features = ["bundled"] }
+rusqlite = { version = "0.41", features = ["bundled"] }
 reqwest = { version = "0.13", default-features = false, features = ["blocking", "json", "rustls", "multipart"] }
 objc2 = "0.6"
 objc2-foundation = "0.3"
